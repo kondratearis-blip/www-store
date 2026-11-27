@@ -1,0 +1,4 @@
+# Netlify: публикуется только папка site/ (её собирает node scripts/build-site.mjs).
+# Netlify Drop (перетаскивание в браузере) этот файл не читает: перетаскивайте папку site, а не весь проект.
+[build]
+  publish = "site"

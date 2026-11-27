@@ -1,0 +1,15 @@
+# Заголовки Netlify. Файл пишет scripts/build-site.mjs — правьте там, а не здесь.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-3SdIFIWwiwdfMqHlI3iLYQUwgCPIKx7rSlLvZ5k+vHA=' 'sha256-ukAL6bOLzDGJqY4y6HUZ6vFbYSaUuSjJXVcXjcP6Tm4=' 'sha256-rQZN+uUsSVILmy+pnFY8aseklYd4GzAiuyM5y5O5b0g=' 'sha256-BiM4l+7MsEjkp+vt3mlrCZDx2quzkQJL/pOI1nL4lSU='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin
+  X-Frame-Options: DENY
+
+/*.jpg
+  Cache-Control: public, max-age=86400
+
+/*.png
+  Cache-Control: public, max-age=86400
